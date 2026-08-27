@@ -19,7 +19,7 @@ Desenvolver, em grupo, quatro projetos Web abordando o mesmo tema, utilizando di
 ## 👥 Integrantes do Grupo
 
 * **Ana Paula** — [GitHub](https://github.com/AnaPaulaMaximo)
-* **Pedro Vitor 2** — [GitHub](https://github.com/Pedro-Vitor-Ribeiro-Silva)
+* **Pedro Vitor** — [GitHub](https://github.com/Pedro-Vitor-Ribeiro-Silva)
 * **Pietro** — [GitHub](https://github.com/pietrosantos15)
 
 
@@ -33,4 +33,4 @@ Desenvolver, em grupo, quatro projetos Web abordando o mesmo tema, utilizando di
 | **Projeto 02** | Vue.js | [GitHub](https://github.com/pietrosantos15/projetovue) |
 | **Projeto 03** | Angular | [GitHub](https://github.com/Pedro-Vitor-Ribeiro-Silva/ProjetoAngular) |
 | **Projeto 04** | Next.js | [GitHub](https://github.com/AnaPaulaMaximo/meu-projeto-next) |
-| **Projeto 05** | *Cópia de Repositório* | [GitHub](https://github.com/seu-usuario/seu-repo-fork) |
+| **Projeto 05** | *Cópia de Repositório* | [GitHub](https://github.com/pietrosantos15/CardGlassmorphism) |
