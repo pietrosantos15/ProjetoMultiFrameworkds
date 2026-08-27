@@ -29,7 +29,7 @@ Desenvolver, em grupo, quatro projetos Web abordando o mesmo tema, utilizando di
 
 | Projeto | Tecnologia | Repositório |
 | :--- | :---: | :---: |
-| **Projeto 01** | React | [GitHub](https://github.com/seu-usuario/seu-repo-react) |
+| **Projeto 01** | React | [GitHub](https://github.com/AnaPaulaMaximo/meu-projeto-next) |
 | **Projeto 02** | Vue.js | [GitHub](https://github.com/pietrosantos15/projetovue) |
 | **Projeto 03** | Angular | [GitHub](https://github.com/Pedro-Vitor-Ribeiro-Silva/ProjetoAngular) |
 | **Projeto 04** | Next.js | [GitHub](https://github.com/seu-usuario/seu-repo-next) |
